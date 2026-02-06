@@ -1,0 +1,132 @@
+.body {
+    background-color: #8a2be2;
+    transition: 0.3s;
+}
+
+.game {
+    padding-left: 140px;
+    padding-right: 140px;
+    padding-top: 50px;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.again {
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: aliceblue;
+    font-size: 700;
+}
+
+.again:active {
+    transform: scale(0.95);
+    background-color: rgb(233, 51, 15);
+}
+
+.p1 {
+    color: aqua;
+    font-weight: 700;
+}
+
+.main {
+    width: 100%;
+    padding-top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.main__top {
+    color: aqua;
+}
+
+.main__bot {
+    position: relative;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.line {
+    height: 3px;
+    background: #fff;
+}
+
+.number {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -50%);
+
+    width: 100px;
+    height: 80px;
+    background: #fff;
+    color: #000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+    font-weight: bold;
+
+    border-radius: 10px;
+}
+
+.bottom {
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.guess {
+    width: 100px;
+    height: 40px;
+    font-size: 13px;
+    text-align: center;
+
+    background: transparent;
+    border: 3px solid #fff;
+    color: #fff;
+    outline: none;
+}
+
+.check {
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: aliceblue;
+    font-size: 700;
+}
+
+.check:active {
+    transform: scale(0.95);
+    background-color: rgb(29, 233, 15);
+}
+
+.check:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.right {
+    color: aqua;
+    font-size: 700;
+}
